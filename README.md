@@ -1,4 +1,4 @@
-# Cutest Cat Photo Contest — Nose Bubble
+# Cutest Cat Photo Contest — Milk Foam
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 [![Rank](https://make.fun/badge/mamulokan/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
@@ -8,10 +8,9 @@ Entry for the [make.fun Cutest Cat Photo Contest](https://make.fun/bounty/u-mfna
 
 ## The photo
 
-A tiny kitten balances a soap bubble on the tip of its nose — eyes crossed
-toward the bubble, whiskers forward, mid-wonder. The whole image is one
-instant of curiosity: soft fur, a perfect sphere of light, and a face that
-cannot look away.
+A fluffy kitten licks milk foam from its lips — tongue out, whiskers
+forward, mid-taste. The whole image is one instant of delight: soft fur,
+a frothy white moustache, and a face that cannot get enough.
 
 ## How it works
 
